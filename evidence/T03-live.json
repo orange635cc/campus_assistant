@@ -1,0 +1,196 @@
+{
+  "mode": "live",
+  "model": "deepseek-flash",
+  "request": {
+    "name": "班级学习经验分享会",
+    "purpose": "让同学交流学习方法，分享有效的时间管理经验，每个小组展示一个可实践的方法。",
+    "participants": 200,
+    "duration_minutes": 120,
+    "budget_cents": 200000,
+    "organizers": [
+      "李明",
+      "王芳",
+      "张伟",
+      "陈晨",
+      "刘洋",
+      "赵宁"
+    ]
+  },
+  "analysis": {
+    "activity_type": "学习交流",
+    "summary": "班级学习经验分享会，围绕学习方法与时间管理经验交流，各小组展示一个可实践的方法。",
+    "missing_info": []
+  },
+  "plan": {
+    "venue_id": null,
+    "agenda": [
+      {
+        "title": "签到开场",
+        "minutes": 10
+      },
+      {
+        "title": "学习方法分享",
+        "minutes": 33
+      },
+      {
+        "title": "时间管理交流",
+        "minutes": 33
+      },
+      {
+        "title": "小组方法展示",
+        "minutes": 34
+      },
+      {
+        "title": "总结收尾",
+        "minutes": 10
+      }
+    ],
+    "tasks": [
+      {
+        "title": "场地确认",
+        "owner": "李明",
+        "deliverable": "场地与设备确认清单"
+      },
+      {
+        "title": "物资准备",
+        "owner": "王芳",
+        "deliverable": "物资采购与领用清单"
+      },
+      {
+        "title": "通知报名",
+        "owner": "张伟",
+        "deliverable": "报名通知与参与名单"
+      },
+      {
+        "title": "现场执行",
+        "owner": "陈晨",
+        "deliverable": "现场执行与分工表"
+      }
+    ],
+    "notes": [
+      "现有场地最大容量150人，低于活动200人，容量不足，需补充或更换合适场地。",
+      "最低费用为42000分，未超过预算200000分；必需物资按清单准备，不虚构折扣或赞助。",
+      "活动目标明确，五个环节与四项筹备任务已按程序给定时间片和名单安排。"
+    ]
+  },
+  "checks": {
+    "venue": null,
+    "material_bill": [
+      {
+        "id": "M01",
+        "name": "饮用水",
+        "unit": "瓶",
+        "unit_price_cents": 200,
+        "quantity": 200,
+        "subtotal_cents": 40000
+      },
+      {
+        "id": "M02",
+        "name": "活动指示牌",
+        "unit": "套",
+        "unit_price_cents": 2000,
+        "quantity": 1,
+        "subtotal_cents": 2000
+      }
+    ],
+    "total_cost_cents": 42000,
+    "remaining_cents": 158000,
+    "agenda_minutes": 120,
+    "issues": [
+      "没有可用的场地，方案无法确认。"
+    ],
+    "required_missing_info": []
+  },
+  "review": {
+    "verdict": "需修改",
+    "notes": [
+      "checks.issues 非空：当前没有可用的场地，方案无法确认。",
+      "现有场地最大容量150人，低于活动200人，需更换或补充可容纳200人的场地，并重新确认设备与现场条件。",
+      "预算42000分未超过200000分，议程合计120分钟与申请时长一致；但场地未落实前不能判定通过。"
+    ]
+  },
+  "missing_info": [],
+  "verdict": "需修改",
+  "can_confirm": false,
+  "trace": [
+    {
+      "agent": "analysis",
+      "elapsed_ms": 1109,
+      "output": {
+        "activity_type": "学习交流",
+        "summary": "班级学习经验分享会，围绕学习方法与时间管理经验交流，各小组展示一个可实践的方法。",
+        "missing_info": []
+      }
+    },
+    {
+      "agent": "planning",
+      "elapsed_ms": 3607,
+      "output": {
+        "venue_id": null,
+        "agenda": [
+          {
+            "title": "签到开场",
+            "minutes": 10
+          },
+          {
+            "title": "学习方法分享",
+            "minutes": 33
+          },
+          {
+            "title": "时间管理交流",
+            "minutes": 33
+          },
+          {
+            "title": "小组方法展示",
+            "minutes": 34
+          },
+          {
+            "title": "总结收尾",
+            "minutes": 10
+          }
+        ],
+        "tasks": [
+          {
+            "title": "场地确认",
+            "owner": "李明",
+            "deliverable": "场地与设备确认清单"
+          },
+          {
+            "title": "物资准备",
+            "owner": "王芳",
+            "deliverable": "物资采购与领用清单"
+          },
+          {
+            "title": "通知报名",
+            "owner": "张伟",
+            "deliverable": "报名通知与参与名单"
+          },
+          {
+            "title": "现场执行",
+            "owner": "陈晨",
+            "deliverable": "现场执行与分工表"
+          }
+        ],
+        "notes": [
+          "现有场地最大容量150人，低于活动200人，容量不足，需补充或更换合适场地。",
+          "最低费用为42000分，未超过预算200000分；必需物资按清单准备，不虚构折扣或赞助。",
+          "活动目标明确，五个环节与四项筹备任务已按程序给定时间片和名单安排。"
+        ]
+      }
+    },
+    {
+      "agent": "review",
+      "elapsed_ms": 2400,
+      "output": {
+        "verdict": "需修改",
+        "notes": [
+          "checks.issues 非空：当前没有可用的场地，方案无法确认。",
+          "现有场地最大容量150人，低于活动200人，需更换或补充可容纳200人的场地，并重新确认设备与现场条件。",
+          "预算42000分未超过200000分，议程合计120分钟与申请时长一致；但场地未落实前不能判定通过。"
+        ]
+      }
+    }
+  ],
+  "notice": "live 模式：已调用真实模型。",
+  "result_id": "ff1dc88861774f9a820e741b6069599b"
+}

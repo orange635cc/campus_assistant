@@ -1,0 +1,9 @@
+{
+ "mode": "mock",
+ "endpoint": "",
+ "model": "",
+ "api_key": "",
+ "timeout_seconds": 90,
+ "max_tokens": 2400,
+ "temperature": 0
+}

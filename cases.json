@@ -1,0 +1,67 @@
+[
+ {
+  "id": "T01",
+  "label": "标准活动",
+  "request": {
+   "name": "班级学习经验分享会",
+   "purpose": "让同学交流学习方法，分享有效的时间管理经验，每个小组展示一个可实践的方法。",
+   "participants": 30,
+   "duration_minutes": 120,
+   "budget_cents": 50000,
+   "organizers": ["李明", "王芳", "张伟", "陈晨", "刘洋", "赵宁"]
+  },
+  "expected": {"venue_id": "V01", "total_cost_cents": 8000, "verdict": "通过"}
+ },
+ {
+  "id": "T02",
+  "label": "预算不足",
+  "request": {
+   "name": "班级学习经验分享会",
+   "purpose": "让同学交流学习方法，分享有效的时间管理经验，每个小组展示一个可实践的方法。",
+   "participants": 30,
+   "duration_minutes": 120,
+   "budget_cents": 5000,
+   "organizers": ["李明", "王芳", "张伟", "陈晨", "刘洋", "赵宁"]
+  },
+  "expected": {"venue_id": "V01", "total_cost_cents": 8000, "verdict": "需修改"}
+ },
+ {
+  "id": "T03",
+  "label": "容量不足",
+  "request": {
+   "name": "班级学习经验分享会",
+   "purpose": "让同学交流学习方法，分享有效的时间管理经验，每个小组展示一个可实践的方法。",
+   "participants": 200,
+   "duration_minutes": 120,
+   "budget_cents": 200000,
+   "organizers": ["李明", "王芳", "张伟", "陈晨", "刘洋", "赵宁"]
+  },
+  "expected": {"venue_id": null, "total_cost_cents": 42000, "verdict": "需修改"}
+ },
+ {
+  "id": "T04",
+  "label": "需要更大场地",
+  "request": {
+   "name": "班级学习经验分享会",
+   "purpose": "让同学交流学习方法，分享有效的时间管理经验，每个小组展示一个可实践的方法。",
+   "participants": 60,
+   "duration_minutes": 120,
+   "budget_cents": 50000,
+   "organizers": ["李明", "王芳", "张伟", "陈晨", "刘洋", "赵宁"]
+  },
+  "expected": {"venue_id": "V02", "total_cost_cents": 24000, "verdict": "通过"}
+ },
+ {
+  "id": "T05",
+  "label": "活动目标缺失",
+  "request": {
+   "name": "班级学习经验分享会",
+   "purpose": "",
+   "participants": 30,
+   "duration_minutes": 120,
+   "budget_cents": 50000,
+   "organizers": ["李明", "王芳", "张伟", "陈晨", "刘洋", "赵宁"]
+  },
+  "expected": {"venue_id": "V01", "total_cost_cents": 8000, "verdict": "需补充"}
+ }
+]

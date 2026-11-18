@@ -1,0 +1,199 @@
+{
+  "mode": "live",
+  "model": "deepseek-flash",
+  "request": {
+    "name": "班级学习经验分享会",
+    "purpose": "让同学交流学习方法，分享有效的时间管理经验，每个小组展示一个可实践的方法。",
+    "participants": 30,
+    "duration_minutes": 120,
+    "budget_cents": 50000,
+    "organizers": [
+      "李明",
+      "王芳",
+      "张伟",
+      "陈晨",
+      "刘洋",
+      "赵宁"
+    ]
+  },
+  "analysis": {
+    "activity_type": "学习交流",
+    "summary": "班级学习经验分享会，30人参加，时长120分钟，各小组展示可实践的学习方法与时间管理经验。",
+    "missing_info": []
+  },
+  "plan": {
+    "venue_id": "V01",
+    "agenda": [
+      {
+        "title": "签到开场",
+        "minutes": 10
+      },
+      {
+        "title": "学习方法分享",
+        "minutes": 33
+      },
+      {
+        "title": "小组方法展示",
+        "minutes": 33
+      },
+      {
+        "title": "时间管理交流",
+        "minutes": 34
+      },
+      {
+        "title": "总结收尾",
+        "minutes": 10
+      }
+    ],
+    "tasks": [
+      {
+        "title": "场地确认",
+        "owner": "李明",
+        "deliverable": "场地与设备确认清单"
+      },
+      {
+        "title": "物资准备",
+        "owner": "王芳",
+        "deliverable": "饮用水与指示牌准备清单"
+      },
+      {
+        "title": "通知报名",
+        "owner": "张伟",
+        "deliverable": "活动通知与报名名单"
+      },
+      {
+        "title": "现场执行",
+        "owner": "陈晨",
+        "deliverable": "现场流程与分工表"
+      }
+    ],
+    "notes": [
+      "推荐场地V01容量40人，可容纳30人；最低费用未超过预算。",
+      "本草案未包含预约、采购或通知动作，需按流程确认后执行。",
+      "各小组需准备一个可实践的学习或时间管理方法用于展示。"
+    ]
+  },
+  "checks": {
+    "venue": {
+      "id": "V01",
+      "name": "教学样例研讨室",
+      "capacity": 40,
+      "fee_cents": 0
+    },
+    "material_bill": [
+      {
+        "id": "M01",
+        "name": "饮用水",
+        "unit": "瓶",
+        "unit_price_cents": 200,
+        "quantity": 30,
+        "subtotal_cents": 6000
+      },
+      {
+        "id": "M02",
+        "name": "活动指示牌",
+        "unit": "套",
+        "unit_price_cents": 2000,
+        "quantity": 1,
+        "subtotal_cents": 2000
+      }
+    ],
+    "total_cost_cents": 8000,
+    "remaining_cents": 42000,
+    "agenda_minutes": 120,
+    "issues": [],
+    "required_missing_info": []
+  },
+  "review": {
+    "verdict": "通过",
+    "notes": [
+      "程序检查显示，场地、物资、时长、预算均无冲突：V01容量40人可容纳30人，议程合计120分钟，总费用8000分未超过50000分预算。",
+      "analysis.missing_info与checks.required_missing_info均为空，关键信息齐全，无需补充。",
+      "方案包含场地确认、物资准备、通知报名和现场执行，分工与交付物基本覆盖筹备环节；通过仅表示当前教学草案满足约束，不代表真实预约、采购或审批完成。"
+    ]
+  },
+  "missing_info": [],
+  "verdict": "通过",
+  "can_confirm": true,
+  "trace": [
+    {
+      "agent": "analysis",
+      "elapsed_ms": 676,
+      "output": {
+        "activity_type": "学习交流",
+        "summary": "班级学习经验分享会，30人参加，时长120分钟，各小组展示可实践的学习方法与时间管理经验。",
+        "missing_info": []
+      }
+    },
+    {
+      "agent": "planning",
+      "elapsed_ms": 3861,
+      "output": {
+        "venue_id": "V01",
+        "agenda": [
+          {
+            "title": "签到开场",
+            "minutes": 10
+          },
+          {
+            "title": "学习方法分享",
+            "minutes": 33
+          },
+          {
+            "title": "小组方法展示",
+            "minutes": 33
+          },
+          {
+            "title": "时间管理交流",
+            "minutes": 34
+          },
+          {
+            "title": "总结收尾",
+            "minutes": 10
+          }
+        ],
+        "tasks": [
+          {
+            "title": "场地确认",
+            "owner": "李明",
+            "deliverable": "场地与设备确认清单"
+          },
+          {
+            "title": "物资准备",
+            "owner": "王芳",
+            "deliverable": "饮用水与指示牌准备清单"
+          },
+          {
+            "title": "通知报名",
+            "owner": "张伟",
+            "deliverable": "活动通知与报名名单"
+          },
+          {
+            "title": "现场执行",
+            "owner": "陈晨",
+            "deliverable": "现场流程与分工表"
+          }
+        ],
+        "notes": [
+          "推荐场地V01容量40人，可容纳30人；最低费用未超过预算。",
+          "本草案未包含预约、采购或通知动作，需按流程确认后执行。",
+          "各小组需准备一个可实践的学习或时间管理方法用于展示。"
+        ]
+      }
+    },
+    {
+      "agent": "review",
+      "elapsed_ms": 2964,
+      "output": {
+        "verdict": "通过",
+        "notes": [
+          "程序检查显示，场地、物资、时长、预算均无冲突：V01容量40人可容纳30人，议程合计120分钟，总费用8000分未超过50000分预算。",
+          "analysis.missing_info与checks.required_missing_info均为空，关键信息齐全，无需补充。",
+          "方案包含场地确认、物资准备、通知报名和现场执行，分工与交付物基本覆盖筹备环节；通过仅表示当前教学草案满足约束，不代表真实预约、采购或审批完成。"
+        ]
+      }
+    }
+  ],
+  "notice": "live 模式：已调用真实模型。",
+  "result_id": "5e487d4d38284e1399f62106d16c768d"
+}

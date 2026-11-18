@@ -1,0 +1,43 @@
+test_config_example_fallback (__main__.TestConfig.test_config_example_fallback) ... ok
+test_health_error_on_invalid_config (__main__.TestConfig.test_health_error_on_invalid_config) ... ok
+test_health_public_payload (__main__.TestConfig.test_health_public_payload) ... ok
+test_invalid_json_raises (__main__.TestConfig.test_invalid_json_raises) ... ok
+test_invalid_mode_raises (__main__.TestConfig.test_invalid_mode_raises) ... ok
+test_load_config_keeps_full_fields (__main__.TestConfig.test_load_config_keeps_full_fields) ... ok
+test_drafts_are_capped_at_twenty (__main__.TestDraftStore.test_drafts_are_capped_at_twenty) ... ok
+test_missing_field_error_names_field_only (__main__.TestModelClientConfig.test_missing_field_error_names_field_only) ... ok
+test_model_client_receives_full_config (__main__.TestModelClientConfig.test_model_client_receives_full_config) ... ok
+test_board_missing_file_returns_empty (__main__.TestPlanHttpFlow.test_board_missing_file_returns_empty) ... ok
+test_busy_generation_returns_conflict (__main__.TestPlanHttpFlow.test_busy_generation_returns_conflict) ... ok
+test_confirm_and_task_endpoints (__main__.TestPlanHttpFlow.test_confirm_and_task_endpoints) ... ok
+test_confirm_rejects_uploaded_plan (__main__.TestPlanHttpFlow.test_confirm_rejects_uploaded_plan) ... ok
+test_health_and_missing_field_errors_do_not_leak (__main__.TestPlanHttpFlow.test_health_and_missing_field_errors_do_not_leak) ... ok
+test_invalid_request_returns_400 (__main__.TestPlanHttpFlow.test_invalid_request_returns_400) ... ok
+test_plan_endpoint_mock_mode (__main__.TestPlanHttpFlow.test_plan_endpoint_mock_mode) ... ok
+test_plan_endpoint_uses_loaded_full_config (__main__.TestPlanHttpFlow.test_plan_endpoint_uses_loaded_full_config) ... ok
+test_invalid_structure_is_rejected (__main__.TestProcessEventFlow.test_invalid_structure_is_rejected) ... ok
+test_live_failure_does_not_become_mock (__main__.TestProcessEventFlow.test_live_failure_does_not_become_mock) ... ok
+test_models_ignoring_empty_purpose_still_need_info (__main__.TestProcessEventFlow.test_models_ignoring_empty_purpose_still_need_info) ... ok
+test_review_cannot_override_budget_issue (__main__.TestProcessEventFlow.test_review_cannot_override_budget_issue) ... ok
+test_three_calls_and_handoff (__main__.TestProcessEventFlow.test_three_calls_and_handoff) ... ok
+test_confirm_creates_four_tasks_and_data_dir (__main__.TestStorage.test_confirm_creates_four_tasks_and_data_dir) ... ok
+test_expired_draft_is_rejected (__main__.TestStorage.test_expired_draft_is_rejected) ... ok
+test_missing_board_returns_empty (__main__.TestStorage.test_missing_board_returns_empty) ... ok
+test_repeat_confirm_is_rejected (__main__.TestStorage.test_repeat_confirm_is_rejected) ... ok
+test_task_status_persists_and_invalid_is_rejected (__main__.TestStorage.test_task_status_persists_and_invalid_is_rejected) ... ok
+test_unconfirmable_draft_is_rejected (__main__.TestStorage.test_unconfirmable_draft_is_rejected) ... ok
+test_200_people_without_venue (__main__.TestTools.test_200_people_without_venue) ... ok
+test_60_people (__main__.TestTools.test_60_people) ... ok
+test_61_minutes_time_slots (__main__.TestTools.test_61_minutes_time_slots) ... ok
+test_default_30_people (__main__.TestTools.test_default_30_people) ... ok
+test_empty_purpose_marks_required_info (__main__.TestTools.test_empty_purpose_marks_required_info) ... ok
+test_forged_plan_is_detected (__main__.TestTools.test_forged_plan_is_detected) ... ok
+test_invalid_inputs (__main__.TestTools.test_invalid_inputs) ... ok
+test_names_are_stripped (__main__.TestTools.test_names_are_stripped) ... ok
+test_short_budget_keeps_materials (__main__.TestTools.test_short_budget_keeps_materials) ... ok
+test_unknown_venue_is_detected (__main__.TestTools.test_unknown_venue_is_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 4.630s
+
+OK

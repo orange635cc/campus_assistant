@@ -1,0 +1,20 @@
+# 虚拟环境（课前由 uv 创建，不入库）
+.venv/
+
+# 本地真实配置（含密钥，禁止提交）
+config.json
+
+# 运行时数据（草案、任务板）
+data/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器与系统杂项
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 说明：.python-version 必须保留并入库

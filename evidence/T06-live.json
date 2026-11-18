@@ -1,0 +1,195 @@
+{
+  "mode": "live",
+  "model": "deepseek-flash",
+  "request": {
+    "name": "社团读书交流会",
+    "purpose": "交流阅读方法并展示各组读书成果",
+    "participants": 45,
+    "duration_minutes": 90,
+    "budget_cents": 30000,
+    "organizers": [
+      "同学甲",
+      "同学乙"
+    ]
+  },
+  "analysis": {
+    "activity_type": "学习交流",
+    "summary": "社团读书交流会，旨在交流阅读方法并展示各组读书成果，45人参与，时长90分钟，预算300元，由同学甲、同学乙组织。",
+    "missing_info": []
+  },
+  "plan": {
+    "venue_id": "V02",
+    "agenda": [
+      {
+        "title": "签到开场",
+        "minutes": 10
+      },
+      {
+        "title": "阅读方法交流",
+        "minutes": 23
+      },
+      {
+        "title": "小组读书成果展示",
+        "minutes": 23
+      },
+      {
+        "title": "交流讨论",
+        "minutes": 24
+      },
+      {
+        "title": "总结收尾",
+        "minutes": 10
+      }
+    ],
+    "tasks": [
+      {
+        "title": "场地确认",
+        "owner": "同学甲",
+        "deliverable": "场地与设备确认清单"
+      },
+      {
+        "title": "物资准备",
+        "owner": "同学乙",
+        "deliverable": "饮用水与指示牌准备清单"
+      },
+      {
+        "title": "通知报名",
+        "owner": "同学甲",
+        "deliverable": "报名通知与参与名单"
+      },
+      {
+        "title": "现场执行",
+        "owner": "同学乙",
+        "deliverable": "现场流程执行表"
+      }
+    ],
+    "notes": [
+      "推荐场地为教学样例活动室，容量80人，可满足45人参与需求。",
+      "固定物资按每位参与者一瓶饮用水、每场一套活动指示牌配置。",
+      "本草案仅为筹备安排，尚未预约场地、采购物资或发送通知。"
+    ]
+  },
+  "checks": {
+    "venue": {
+      "id": "V02",
+      "name": "教学样例活动室",
+      "capacity": 80,
+      "fee_cents": 10000
+    },
+    "material_bill": [
+      {
+        "id": "M01",
+        "name": "饮用水",
+        "unit": "瓶",
+        "unit_price_cents": 200,
+        "quantity": 45,
+        "subtotal_cents": 9000
+      },
+      {
+        "id": "M02",
+        "name": "活动指示牌",
+        "unit": "套",
+        "unit_price_cents": 2000,
+        "quantity": 1,
+        "subtotal_cents": 2000
+      }
+    ],
+    "total_cost_cents": 21000,
+    "remaining_cents": 9000,
+    "agenda_minutes": 90,
+    "issues": [],
+    "required_missing_info": []
+  },
+  "review": {
+    "verdict": "通过",
+    "notes": [
+      "checks.issues为空，checks.required_missing_info与analysis.missing_info均为空，未触发需修改或需补充条件。",
+      "方案包含场地、90分钟议程、任务分工及交付物，议题与活动目的相符，当前筹备草案无明显遗漏。",
+      "程序检查显示场地容量与预算等约束满足要求；通过仅表示教学草案满足约束，不表示真实预约、采购或审批已完成。"
+    ]
+  },
+  "missing_info": [],
+  "verdict": "通过",
+  "can_confirm": true,
+  "trace": [
+    {
+      "agent": "analysis",
+      "elapsed_ms": 2006,
+      "output": {
+        "activity_type": "学习交流",
+        "summary": "社团读书交流会，旨在交流阅读方法并展示各组读书成果，45人参与，时长90分钟，预算300元，由同学甲、同学乙组织。",
+        "missing_info": []
+      }
+    },
+    {
+      "agent": "planning",
+      "elapsed_ms": 4957,
+      "output": {
+        "venue_id": "V02",
+        "agenda": [
+          {
+            "title": "签到开场",
+            "minutes": 10
+          },
+          {
+            "title": "阅读方法交流",
+            "minutes": 23
+          },
+          {
+            "title": "小组读书成果展示",
+            "minutes": 23
+          },
+          {
+            "title": "交流讨论",
+            "minutes": 24
+          },
+          {
+            "title": "总结收尾",
+            "minutes": 10
+          }
+        ],
+        "tasks": [
+          {
+            "title": "场地确认",
+            "owner": "同学甲",
+            "deliverable": "场地与设备确认清单"
+          },
+          {
+            "title": "物资准备",
+            "owner": "同学乙",
+            "deliverable": "饮用水与指示牌准备清单"
+          },
+          {
+            "title": "通知报名",
+            "owner": "同学甲",
+            "deliverable": "报名通知与参与名单"
+          },
+          {
+            "title": "现场执行",
+            "owner": "同学乙",
+            "deliverable": "现场流程执行表"
+          }
+        ],
+        "notes": [
+          "推荐场地为教学样例活动室，容量80人，可满足45人参与需求。",
+          "固定物资按每位参与者一瓶饮用水、每场一套活动指示牌配置。",
+          "本草案仅为筹备安排，尚未预约场地、采购物资或发送通知。"
+        ]
+      }
+    },
+    {
+      "agent": "review",
+      "elapsed_ms": 3046,
+      "output": {
+        "verdict": "通过",
+        "notes": [
+          "checks.issues为空，checks.required_missing_info与analysis.missing_info均为空，未触发需修改或需补充条件。",
+          "方案包含场地、90分钟议程、任务分工及交付物，议题与活动目的相符，当前筹备草案无明显遗漏。",
+          "程序检查显示场地容量与预算等约束满足要求；通过仅表示教学草案满足约束，不表示真实预约、采购或审批已完成。"
+        ]
+      }
+    }
+  ],
+  "notice": "live 模式：已调用真实模型。",
+  "result_id": "83d1cf657b024880aa674ade95dbeb04"
+}

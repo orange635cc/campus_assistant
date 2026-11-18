@@ -1,0 +1,199 @@
+{
+  "mode": "live",
+  "model": "deepseek-flash",
+  "request": {
+    "name": "班级学习经验分享会",
+    "purpose": "让同学交流学习方法，分享有效的时间管理经验，每个小组展示一个可实践的方法。",
+    "participants": 30,
+    "duration_minutes": 120,
+    "budget_cents": 5000,
+    "organizers": [
+      "李明",
+      "王芳",
+      "张伟",
+      "陈晨",
+      "刘洋",
+      "赵宁"
+    ]
+  },
+  "analysis": {
+    "activity_type": "学习交流",
+    "summary": "组织班级学习经验分享会，30人参加，时长120分钟。同学交流学习方法与时间管理经验，各小组展示一个可实践的方法。",
+    "missing_info": []
+  },
+  "plan": {
+    "venue_id": "V01",
+    "agenda": [
+      {
+        "title": "签到与开场",
+        "minutes": 10
+      },
+      {
+        "title": "学习方法交流",
+        "minutes": 33
+      },
+      {
+        "title": "时间管理分享",
+        "minutes": 33
+      },
+      {
+        "title": "小组方法展示",
+        "minutes": 34
+      },
+      {
+        "title": "总结与反馈",
+        "minutes": 10
+      }
+    ],
+    "tasks": [
+      {
+        "title": "场地确认",
+        "owner": "李明",
+        "deliverable": "场地与设备确认清单"
+      },
+      {
+        "title": "物资准备",
+        "owner": "王芳",
+        "deliverable": "物资清单与领用记录"
+      },
+      {
+        "title": "通知报名",
+        "owner": "张伟",
+        "deliverable": "报名通知与参与名单"
+      },
+      {
+        "title": "现场执行",
+        "owner": "陈晨",
+        "deliverable": "现场流程执行表"
+      }
+    ],
+    "notes": [
+      "最低费用超过预算，预算不足，需调整预算或方案；必需物资不得删减。",
+      "推荐场地容量满足30人需求；场地预约、物资采购和通知发送均待执行。"
+    ]
+  },
+  "checks": {
+    "venue": {
+      "id": "V01",
+      "name": "教学样例研讨室",
+      "capacity": 40,
+      "fee_cents": 0
+    },
+    "material_bill": [
+      {
+        "id": "M01",
+        "name": "饮用水",
+        "unit": "瓶",
+        "unit_price_cents": 200,
+        "quantity": 30,
+        "subtotal_cents": 6000
+      },
+      {
+        "id": "M02",
+        "name": "活动指示牌",
+        "unit": "套",
+        "unit_price_cents": 2000,
+        "quantity": 1,
+        "subtotal_cents": 2000
+      }
+    ],
+    "total_cost_cents": 8000,
+    "remaining_cents": -3000,
+    "agenda_minutes": 120,
+    "issues": [
+      "总费用超出预算。"
+    ],
+    "required_missing_info": []
+  },
+  "review": {
+    "verdict": "需修改",
+    "notes": [
+      "程序检查显示总费用为8000分，超出5000分预算，缺口为3000分；按规则应判为需修改。",
+      "需调整预算或方案以消除超支；方案备注已提示必需物资不得删减，因此不能简单删减必需物资。",
+      "场地容量40人满足30人需求，议程合计120分钟与活动时长一致；当前仅为教学草案，预约、采购和审批均未完成。"
+    ]
+  },
+  "missing_info": [],
+  "verdict": "需修改",
+  "can_confirm": false,
+  "trace": [
+    {
+      "agent": "analysis",
+      "elapsed_ms": 800,
+      "output": {
+        "activity_type": "学习交流",
+        "summary": "组织班级学习经验分享会，30人参加，时长120分钟。同学交流学习方法与时间管理经验，各小组展示一个可实践的方法。",
+        "missing_info": []
+      }
+    },
+    {
+      "agent": "planning",
+      "elapsed_ms": 6512,
+      "output": {
+        "venue_id": "V01",
+        "agenda": [
+          {
+            "title": "签到与开场",
+            "minutes": 10
+          },
+          {
+            "title": "学习方法交流",
+            "minutes": 33
+          },
+          {
+            "title": "时间管理分享",
+            "minutes": 33
+          },
+          {
+            "title": "小组方法展示",
+            "minutes": 34
+          },
+          {
+            "title": "总结与反馈",
+            "minutes": 10
+          }
+        ],
+        "tasks": [
+          {
+            "title": "场地确认",
+            "owner": "李明",
+            "deliverable": "场地与设备确认清单"
+          },
+          {
+            "title": "物资准备",
+            "owner": "王芳",
+            "deliverable": "物资清单与领用记录"
+          },
+          {
+            "title": "通知报名",
+            "owner": "张伟",
+            "deliverable": "报名通知与参与名单"
+          },
+          {
+            "title": "现场执行",
+            "owner": "陈晨",
+            "deliverable": "现场流程执行表"
+          }
+        ],
+        "notes": [
+          "最低费用超过预算，预算不足，需调整预算或方案；必需物资不得删减。",
+          "推荐场地容量满足30人需求；场地预约、物资采购和通知发送均待执行。"
+        ]
+      }
+    },
+    {
+      "agent": "review",
+      "elapsed_ms": 3461,
+      "output": {
+        "verdict": "需修改",
+        "notes": [
+          "程序检查显示总费用为8000分，超出5000分预算，缺口为3000分；按规则应判为需修改。",
+          "需调整预算或方案以消除超支；方案备注已提示必需物资不得删减，因此不能简单删减必需物资。",
+          "场地容量40人满足30人需求，议程合计120分钟与活动时长一致；当前仅为教学草案，预约、采购和审批均未完成。"
+        ]
+      }
+    }
+  ],
+  "notice": "live 模式：已调用真实模型。",
+  "result_id": "1398ef281b804cb89c2750e13c4240ee"
+}
